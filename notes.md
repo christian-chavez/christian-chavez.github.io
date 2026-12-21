@@ -15,6 +15,14 @@ Some docs, notes and proofs.
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-20</td>
+      <td>
+        <a href="/assets/docs/rapport-algebres-de-hall.pdf">
+          Les algèbres de Hall, project report for MAT728, Fonctions symétriques et représentations de groupes finis, Université de Sherbrooke
+        </a>
+      </td>
+    </tr>
+    <tr>
       <td>2026-07-30</td>
       <td>
         <a href="/assets/docs/E-2026-07-30.xopp.pdf">
