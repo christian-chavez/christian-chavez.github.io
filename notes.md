@@ -18,7 +18,7 @@ Some docs, notes and proofs.
       <td>2026-12-20</td>
       <td>
         <a href="/assets/docs/rapport-algebres-de-hall.pdf">
-          Les algèbres de Hall, project report for MAT728, Fonctions symétriques et représentations de groupes finis, Université de Sherbrooke
+          Les algèbres de Hall, MAT728 report, Université de Sherbrooke
         </a>
       </td>
     </tr>

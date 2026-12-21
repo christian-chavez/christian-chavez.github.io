@@ -12,7 +12,7 @@ permalink: /presentations/
 
 | Date | Title | At |
 |---|---|---|
-| 2026-12-15 | [Les algèbres de Hall](/assets/presentations/algebres-de-hall.pdf) | Course presentation, MAT728 – Fonctions symétriques et représentations de groupes finis, Université de Sherbrooke, Canada |
+| 2026-12-15 | [Les algèbres de Hall](/assets/presentations/algebres-de-hall.pdf) | MAT728 course presentation, Université de Sherbrooke, Canada |
 | 2026-11-25 | [Une action monoïdale sur la catégorie des cordes](/assets/presentations/action-monoidale-cordes/index.html) | [Séminaire de maîtrise](https://sag.recherche.usherbrooke.ca/activites#acc-3082-2325), Université de Sherbrooke, Canada |
 | 2026-10-17 | [Interleavings and cluster categories arising from the circle](/assets/presentations/interleavings-circle/index.html) | [36th Meeting on the Representation Theory of Algebras](https://cliff.recherche.usherbrooke.ca/rta2026-home/), Université de Sherbrooke, Canada |
 | 2026-09-29 | [Le théorème de Sylvester–Gallai](/assets/presentations/sylvester-gallai/index.html) | Université de Sherbrooke, Canada |
