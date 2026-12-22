@@ -6,6 +6,7 @@ permalink: /teaching/
 
 | Term | Course | Role | Institution |
 |---|---|---|---|
+| 2027, Winter | [MAT115 – Logique et mathématiques discrètes](https://www.usherbrooke.ca/admission/fiches-cours/mat115) | Teaching assistant and grader | Université de Sherbrooke |
 | 2026, Fall | [MAT120 – Mathématiques discrètes](https://www.usherbrooke.ca/admission/fiches-cours/MAT120/mathematiques-discretes/) | Teaching assistant | Université de Sherbrooke |
 | 2026, Winter | [MAT253 – Algèbre linéaire](https://www.usherbrooke.ca/admission/fiches-cours/MAT253/algebre-lineaire/) | Grader | Université de Sherbrooke |
 | 2025, Fall | [MAT193 – Algèbre linéaire](https://www.usherbrooke.ca/admission/fiches-cours/MAT193/algebre-lineaire/) | Grader | Université de Sherbrooke |
